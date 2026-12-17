@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <string name="message_keypair_does_not_exist">KeyPair does not exist in Keystore</string>
+    
+    <string name="message_problem_encryption">Problem during Encryption</string>
+    
+    <string name="veridiumid_fourf_cancel">Cancel</string>
+    
+    <string name="veridiumid_fourf_encountered_error">An error was encountered</string>
+    
+    <string name="veridiumid_fourf_enrollment_failed">Enrollment Failed</string>
+    
+    <string name="veridiumid_fourf_fail_authenticate">"Sorry, we couldn't recognise you"</string>
+    
+    <string name="veridiumid_fourf_fingerprint_recognition_failed">Fingerprint Recognition Failed</string>
+    
+    <string name="veridiumid_fourf_grant_permission">Allow</string>
+    
+    <string name="veridiumid_fourf_hand">hand</string>
+    
+    <string name="veridiumid_fourf_hold_fingers_apart">Hold your fingers apart</string>
+    
+    <string name="veridiumid_fourf_hold_fingers_together">Hold your fingers together</string>
+    
+    <string name="veridiumid_fourf_hold_still">Hold Still</string>
+    
+    <string name="veridiumid_fourf_index">index finger</string>
+    
+    <string name="veridiumid_fourf_left">left</string>
+    
+    <string name="veridiumid_fourf_little">little finger</string>
+    
+    <string name="veridiumid_fourf_middle">middle finger</string>
+    
+    <string name="veridiumid_fourf_missing_permissions_explanation">Application requires Camera Permission in order to access Biometrics. To continue, please grant this permission.</string>
+    
+    <string name="veridiumid_fourf_missing_permissions_message">Required permissions are missing. Please see Settings to enable them.</string>
+    
+    <string name="veridiumid_fourf_move_away">Move hand further away</string>
+    
+    <string name="veridiumid_fourf_move_closer">Move hand closer</string>
+    
+    <string name="veridiumid_fourf_move_down">Move your hand down</string>
+    
+    <string name="veridiumid_fourf_move_left">Move your hand left</string>
+    
+    <string name="veridiumid_fourf_move_right">Move your hand right</string>
+    
+    <string name="veridiumid_fourf_move_up">Move your hand up</string>
+    
+    <string name="veridiumid_fourf_ok">OK</string>
+    
+    <string name="veridiumid_fourf_out_of_focus">Out of focus</string>
+    
+    <string name="veridiumid_fourf_present_your">Please present your</string>
+    
+    <string name="veridiumid_fourf_requires_restart">Something went wrong. Please try again</string>
+    
+    <string name="veridiumid_fourf_right">right</string>
+    
+    <string name="veridiumid_fourf_ring">ring finger</string>
+    
+    <string name="veridiumid_fourf_searching">Searching…</string>
+    
+    <string name="veridiumid_fourf_settings">Settings</string>
+    
+    <string name="veridiumid_fourf_sorry">Sorry</string>
+    
+    <string name="veridiumid_fourf_success_all_scans_complete">All scans complete</string>
+    
+    <string name="veridiumid_fourf_success_first_scan_complete">Scan 1 of 2 complete</string>
+    
+    <string name="veridiumid_fourf_success_first_scan_of_three_complete">Scan 1 of 3 complete</string>
+    
+    <string name="veridiumid_fourf_success_second_scan_of_three_complete">Scan 2 of 3 complete</string>
+    
+    <string name="veridiumid_fourf_switch_hand">Switch hands</string>
+    
+    <string name="veridiumid_fourf_thumb">thumb</string>
+    
+    <string name="veridiumid_fourf_turn_thumb">Turn your thumb</string>
+    
+    <string name="veridiumid_fourf_you_have_completed_enrollment">Encrypting your data</string>
+    
+    <style name="veridiumid_fourf_dialog_slide">
+        <item name="android:windowEnterAnimation">@anim/veridiumid_fourf_slide_from_bottom</item>
+        <item name="android:windowExitAnimation">@anim/veridiumid_fourf_slide_down</item>
+    </style>
+
+    <color name="fingerselector_color_bkg">#132998</color>
+    
+    <string name="fingerselector_tap_on_fingers">Tap the fingers you wish to capture.</string>
+    
+    <string name="fingerselector_cancel">CANCEL</string>
+    
+    <string name="fingerselector_finish">FINISH</string>
+    
+    <color name="veridiumid_fourf_titlebar">#0c1659</color>
+    
+    <string name="veridiumid_fourf_too_far">TOO FAR</string>
+    
+    <string name="veridiumid_fourf_too_close">TOO CLOSE</string>
+    
+    <string name="veridiumid_fourf_name">4 Fingers TouchlessID</string>
+    
+    <string name="veridiumid_fourf_on">ON</string>
+    
+    <string name="veridiumid_fourf_force">FORCE</string>
+    
+    <color name="transparent">#00000000</color>
+    
+    <color name="veridiumid_fourf_overlay">#be000000</color>
+    
+    <string name="veridiumid_fourf_help">Help</string>
+    
+    <string name="veridiumid_fourf_help_text">"Keep your fingers together and avoid pointing them towards the camera.
+
+Position your fingers roughly in the guide. You do not need to match the guide exactly.
+
+Try moving your hand a bit further away, or steadying on a table.
+
+Avoid bright environments where it is difficult to see your fingerprints."</string>
+    
+    <string name="veridiumid_fourf_continue">Continue</string>
+    
+    <string name="veridiumid_fourf_title_select_fourf_hand">Select hand</string>
+    
+    <string name="veridiumid_fourf_label_left_hand_only">Left hand only</string>
+    
+    <string name="veridiumid_fourf_label_right_hand_only">Right hand only</string>
+    
+    <string name="veridiumid_fourf_label_both_hands">Both hands</string>
+    
+    <string name="veridiumid_fourf_both_hands_message">This gives you the option to change hands when you authenticate</string>
+    
+    <color name="theme_colorPrimary">#3f51b5</color>
+    
+    <string name="veridiumid_fourf_get_started">Get Started</string>
+    
+    <color name="fingerselector_color_button_pressed">#132998</color>
+    
+    <color name="fingerselector_color_button">#0a1463</color>
+    
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item />
+    </string-array>
+    
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item />
+    </string-array>
+    
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:orientation="vertical" android:id="@+id/background_layout" android:layout_width="144.0dp" android:layout_height="144.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.veridiumid.sdk.fourf.ui.SlidingImageView android:id="@+id/processing_fingerprint_image_authenticator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:src="@drawable/veridiumid_fourf_processing_fingerprint" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_centerInParent="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignLeft="@+id/processing_fingerprint_image_authenticator" android:layout_alignTop="@+id/processing_fingerprint_image_authenticator" android:layout_alignRight="@+id/processing_fingerprint_image_authenticator" android:layout_alignBottom="@+id/processing_fingerprint_image_authenticator">
+        <ImageView android:id="@+id/splash_line_authenticator" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/veridiumid_fourf_line3" android:adjustViewBounds="true" />
+    </LinearLayout>
+</RelativeLayout>

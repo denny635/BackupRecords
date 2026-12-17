@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center">
+        <shape android:shape="rectangle">
+            <corners android:radius="15.0dp" android:topLeftRadius="8.0dp" android:topRightRadius="8.0dp" android:bottomLeftRadius="8.0dp" android:bottomRightRadius="8.0dp" />
+            <solid android:color="#ffffff" />
+        </shape>
+    </item>
+    <item android:gravity="center_vertical" android:left="1.0dp" android:right="85.0dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="30.0dp" android:topLeftRadius="8.0dp" android:topRightRadius="0.0dp" android:bottomLeftRadius="8.0dp" android:bottomRightRadius="0.0dp" />
+            <solid android:color="#000000" />
+            <size android:height="28.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <size android:height="30.0dp" android:width="170.0dp" />
+            <padding android:left="0.0dp" android:top="0.0dp" android:right="0.0dp" android:bottom="0.0dp" />
+        </shape>
+    </item>
+</layer-list>

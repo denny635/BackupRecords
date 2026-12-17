@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:orientation="vertical" android:id="@+id/mainDialog" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@+id/ll_dialog_box" android:background="@drawable/veridiumid_fourf_rounded_corner_dialog" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_gravity="center_horizontal" android:id="@+id/rl_container" android:layout_width="70.0dp" android:layout_height="70.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp">
+                <ImageView android:id="@+id/imageView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/veridiumid_fourf_complete_background" android:scaleType="fitCenter" android:layout_centerHorizontal="true" />
+                <ImageView android:id="@+id/imageView2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/veridiumid_fourf_complete_foreground" android:scaleType="fitCenter" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <TextView android:textSize="22.0sp" android:textColor="@android:color/black" android:layout_gravity="center_horizontal" android:id="@+id/tv_mainText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:text="Success" android:textAllCaps="true" android:textAlignment="center" />
+            <TextView android:textSize="16.0sp" android:textColor="@android:color/black" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@+id/tv_smallMessage" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:text="Your fingerprints are successfully scanned." />
+            <View android:textColor="@android:color/black" android:id="@+id/lineAcross1" android:background="@android:color/darker_gray" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@+id/button_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:weightSum="2.0" android:layout_weight="2.5" android:layout_below="@+id/tv_smallMessage" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" android:layout_alignParentStart="true">
+                <Button android:textSize="17.0sp" android:textColor="#38c0cc" android:layout_gravity="center_vertical" android:id="@+id/button_cancel" android:background="@android:color/transparent" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_weight="1.0" android:textAllCaps="false" />
+                <View android:textColor="@android:color/black" android:id="@+id/lineAcross2" android:background="@android:color/darker_gray" android:layout_width="1.0dp" android:layout_height="match_parent" />
+                <Button android:textSize="17.0sp" android:textColor="#38c0cc" android:layout_gravity="center_vertical" android:id="@+id/button_custom_next" android:background="@android:color/transparent" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_weight="1.0" android:textAllCaps="false" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="10.0dp" android:weightSum="2.0">
+                <Button android:textSize="17.0sp" android:textColor="#38c0cc" android:layout_gravity="center_vertical" android:id="@+id/button_next" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp" android:text="OK" android:textAllCaps="false" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="60.0dp" android:topLeftRadius="30.0dp" android:topRightRadius="30.0dp" android:bottomLeftRadius="30.0dp" android:bottomRightRadius="30.0dp" />
+            <solid android:color="#38c0cc" />
+            <padding android:left="0.0dp" android:top="0.0dp" android:right="0.0dp" android:bottom="0.0dp" />
+            <size android:height="60.0dp" android:width="270.0dp" />
+        </shape>
+    </item>
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <corners android:radius="60.0dp" android:topLeftRadius="30.0dp" android:topRightRadius="30.0dp" android:bottomLeftRadius="30.0dp" android:bottomRightRadius="30.0dp" />
+            <solid android:color="#884e4e4e" />
+            <padding android:left="0.0dp" android:top="0.0dp" android:right="0.0dp" android:bottom="0.0dp" />
+            <size android:height="60.0dp" android:width="270.0dp" />
+        </shape>
+    </item>
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="60.0dp" android:topLeftRadius="30.0dp" android:topRightRadius="30.0dp" android:bottomLeftRadius="30.0dp" android:bottomRightRadius="30.0dp" />
+            <solid android:color="#38c0cc" />
+            <padding android:left="0.0dp" android:top="0.0dp" android:right="0.0dp" android:bottom="0.0dp" />
+            <size android:height="60.0dp" android:width="270.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="60.0dp" android:topLeftRadius="30.0dp" android:topRightRadius="30.0dp" android:bottomLeftRadius="30.0dp" android:bottomRightRadius="30.0dp" />
+            <solid android:color="#38c0cc" />
+            <padding android:left="0.0dp" android:top="0.0dp" android:right="0.0dp" android:bottom="0.0dp" />
+            <size android:height="60.0dp" android:width="270.0dp" />
+        </shape>
+    </item>
+</selector>

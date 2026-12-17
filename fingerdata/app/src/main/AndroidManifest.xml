@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="true" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false" />
+    <uses-feature android:name="android.hardware.fingerprint" android:required="false" />
+
+    <application
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Fingerdata">
+
+        <meta-data
+            android:name="faceoff-license-key"
+            android:value="MTUyLDEzMywyNSwxODcsMTU2LDE0MywxMzgsMTU3LDEyOSwxMjIsMjksOTQsMTc1LDE3NCwxNTMsMTg5LDk5LDE5NywyNDYsMzMsMjQ0LDExNSw2NSwyLDIwMCwxNzIsNzcsMTQ0LDE0OCwyMjQsNjcsMTUzLDkzLDIxMiwxODgsOTQsMTgsMTY2LDE0MywyNDIsMTk2LDYzLDQ5LDQzLDEwMiwxOTYsMTI2LDI2LDE4MywxOTUsMTQzLDE1OSw5NSw1LDE1OCw2MSwxNjMsMjQxLDIzOCwwLDE4OCwxNjQsMjE3LDExNSwyMjEsMTI3LDE2NywyMjIsMzIsMTkwLDQ1LDMyLDI0MywxOTgsMTQ3LDIxOCwxNDgsMTQsOTUsOTEsNjcsNzIsMjM1LDE0MywxNzcsMjUzLDI0NiwxOTMsMTAzLDIyMywxNDQsMTMsMTkwLDI1MCwxNTYsMTMyLDI0MSwyNDUsNSwxOTMsMTA1LDEzMSw2NywyMTUsMjA4LDExOSw3OSwyMiw5LDI0NywxNzksMTM2LDg1LDYyLDEzMywwLDg5LDUwLDgzLDI0OSwxMDIsMTg0LDI2LDYsNDksMTg5LDIxNSw4OSwxNjcsMTc1LDEwMSw1Miw3MCwyNCwyMDUsMjEwLDIyNiwyMjIsMTcyLDEzNyw5Myw0Nyw4OCwxMzgsMjQ2LDE0MSw4MSw1NiwyNTMsNzksODcsMTY4LDIxOCwxMzYsMjIzLDEzMywxMjAsMzQsMTgxLDI5LDEsMTEyLDMxLDE3NSw2MCw5Miw1NSwyMTAsMzgsMTg1LDEyNSwxMTEsMjM2LDc2LDIwMiwyOCwxMTMsMTEyLDI0MCwyMzAsMTczLDg0LDkwLDIwMywyMSwxODAsOTIsMjQxLDIxMyw3MSwxMzIsMTYzLDE1OSwyNywyMiw4MCwxLDUsMTAyLDQ2LDE2NCwyMjMsMjM4LDIyLDExNyw4NywxMzEsMTk3LDIzOSwxNjgsMTY4LDE5OSwzLDExNCwxOTQsMTQzLDEzNCwxODEsMjEwLDUxLDIxOSwyNDEsOTQsMTI0LDE2LDgsNiw1MiwxMDYsMTQzLDE1OSwxOTYsMjQwLDEzLDM3LDkzLDIwMSwxNTEsNTIsMTQ0LDIyNSwxMjgsNTEsNjcsMjEwLDE1NCwxOSwxMiwyMjUsMjQ2LDIxMiwyMTMsMTc2LDE1LDE3OSwxMDUsMSwwLDEs" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name="com.unikrew.faceoff.fingerprint.SecureStorage.SecureStorageProvider"
+            android:authorities="${applicationId}.de.adorsys.android.securestoragelibrary"
+            android:exported="false" />
+
+        <activity
+            android:name="com.unikrew.faceoff.fingerprint.FaceoffFourFBiometricsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+            <meta-data
+                android:name="com.veridiumid.sdk.component.config"
+                android:value="uid=4F, optional=false" />
+        </activity>
+        <activity
+            android:name="com.unikrew.faceoff.fingerprint.FingerprintScannerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+        <activity
+            android:name="com.veridiumid.sdk.fingerselector.FingerSelectionActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+        <activity
+            android:name="com.veridiumid.sdk.activities.BiometricsAggregateActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+    </application>
+
+</manifest>

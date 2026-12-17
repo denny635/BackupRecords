@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@drawable/veridiumid_fourf_divider" android:showDividers="middle|end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="24.0sp" android:gravity="center" android:id="@+id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:text="@string/veridiumid_fourf_title_select_fourf_hand" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/rl_leftHandOnly" android:background="?selectableItemBackground" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="80.0dp">
+        <ImageView android:id="@+id/iv_leftHandIcon" android:layout_width="48.0dp" android:layout_height="wrap_content" android:src="@null" android:adjustViewBounds="true" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24.0dp" android:text="@string/veridiumid_fourf_label_left_hand_only" android:layout_marginStart="24.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/rl_rightHandOnly" android:background="?selectableItemBackground" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="80.0dp">
+        <ImageView android:id="@+id/iv_rightHandIcon" android:layout_width="48.0dp" android:layout_height="wrap_content" android:src="@null" android:adjustViewBounds="true" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24.0dp" android:text="@string/veridiumid_fourf_label_right_hand_only" android:layout_marginStart="24.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@+id/rl_bothHands" android:background="?selectableItemBackground" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="80.0dp">
+        <ImageView android:id="@+id/iv_bothHandsIcon" android:layout_width="48.0dp" android:layout_height="wrap_content" android:src="@null" android:adjustViewBounds="true" />
+        <LinearLayout android:textSize="18.0sp" android:orientation="vertical" android:id="@+id/ll_bothHandsTextContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dp" android:layout_marginStart="24.0dp">
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/veridiumid_fourf_label_both_hands" />
+            <TextView android:textSize="14.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/veridiumid_fourf_both_hands_message" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
